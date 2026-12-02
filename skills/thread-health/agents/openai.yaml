@@ -1,0 +1,12 @@
+interface:
+  display_name: Thread Health
+  short_description: Decide when to continue, compress, or rotate long AI/agent threads.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

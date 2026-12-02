@@ -1,0 +1,13 @@
+interface:
+  display_name: Engineering Prompt Audit
+  short_description: Audit engineering prompts for fast real verticals, historical/golden
+    canaries, bounded repair, durable architecture, and no shadow theater.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

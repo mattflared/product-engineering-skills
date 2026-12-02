@@ -1,0 +1,15 @@
+interface:
+  display_name: Independent Judgment
+  short_description: Independently verify factual and causal claims instead of mirroring
+    user intuitions.
+  default_prompt: Use $independent-judgment to independently test my factual or causal
+    claim against the strongest available evidence before agreeing with it.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
