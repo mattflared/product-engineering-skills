@@ -1,0 +1,14 @@
+interface:
+  display_name: Prompt Brainstorm
+  short_description: Explore divergent options for the next prompt
+  default_prompt: Use $prompt-brainstorm to generate divergent ideas for what our
+    next Cursor prompt could include.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

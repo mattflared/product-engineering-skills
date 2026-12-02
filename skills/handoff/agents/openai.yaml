@@ -1,0 +1,15 @@
+interface:
+  display_name: Handoff
+  short_description: Preserve current product and engineering state across agent handoffs
+  default_prompt: Use $handoff to build or audit a fresh-thread handoff that preserves
+    banked truth, current work in flight, lane ownership, blockers, and the next user-value
+    question.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
