@@ -39,12 +39,24 @@ For teams using multiple engineering agents, consider adding the [full control-t
 
 ## Try it
 
-- "Use Product Narrative to summarize this week's decisions from the supplied Slack threads and issue updates. Link the evidence and flag unresolved human decisions. Do not edit state."
-- "Audit this implementation prompt against Engineering Prompt Audit. Do not rewrite it yet."
-- After reviewing the audit: "Write the revised prompt."
-- "Prompt brainstorm: what different approaches could solve this problem? Do not draft yet."
-- "Check my diagnosis independently against the strongest available evidence."
-- "Thread health: should this run continue or rotate?"
-- "Create a handoff preserving the current proof, blockers and next discriminator."
+Once installed, invoke the skills naturally in your AI conversation.
+No special syntax or elaborate prompts are required.
 
-The project owner should review the source and validate the workflow against their own systems before adopting it. These skills are reusable guidance, not a guarantee of correct execution.
+| Say this | What it does |
+|---|---|
+| `product narrative` | Summarize product decisions, direction, evidence, and open questions. |
+| `prompt brainstorm` | Explore divergent approaches before drafting a prompt. |
+| `audit` | Stress-test an engineering prompt without rewriting it. |
+| `write revised prompt` | Incorporate audit findings into a revised prompt. |
+| `thread health` | Determine whether to continue or start a fresh thread. |
+| `make a handoff` | Transfer current state, proof, blockers, and next steps. |
+| `check my reasoning` | Challenge assumptions and independently evaluate evidence. |
+
+Independent Judgment can also activate naturally when you propose a
+hypothesis or ask for advice.
+
+These commands work best when the conversation already contains the
+relevant product or engineering context.
+
+Review and adapt the skills to your own workflow, architecture, and
+authorization policies before adopting them.
